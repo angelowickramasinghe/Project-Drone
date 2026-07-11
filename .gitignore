@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+*.lck
+**/*~.kicad_pro.lck
+**/~*
+AeroFC/.history/
+AeroFC/_restore_backup_*/
+**/__pycache__/
+*.pyc
+.idea/
+.vscode/
